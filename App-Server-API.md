@@ -11,7 +11,7 @@
 1. errorNum
 2. message
 3. payload:
-3.1 token
+   token
 
 ### /users/create
 * Request Type: POST
@@ -22,4 +22,3 @@
 3. password
 * Response (payload):
 1. payload
-1.1 -
