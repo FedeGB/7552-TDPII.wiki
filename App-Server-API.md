@@ -7,6 +7,7 @@
 * Parameters
 1. user (username / email)
 2. password
+
 * Response:
 1. errorNum
 2. message
