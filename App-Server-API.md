@@ -5,8 +5,8 @@
 * Request Type: GET
 * Content-Type: {application/json}
 * Request
-user (username / email)
-password
+> user (username / email)
+> password
 * Response:
 errorNum
 message
