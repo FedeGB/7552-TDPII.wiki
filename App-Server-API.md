@@ -4,22 +4,23 @@
 ### /users/login
 * Request Type: GET
 * Content-Type: {application/json}
-* Parameters
-1. user (username / email)
-2. password
-
+* Request
+user (username / email)
+password
 * Response:
-1. errorNum
-2. message
-3. payload:
+errorNum
+message
+payload:
    token
 
 ### /users/create
 * Request Type: POST
 * Content-Type: {application/json}
-* Parameters
-1. user (username / email)
-2. name (full name)
-3. password
-* Response (payload):
-1. payload
+* Request
+ user (username / email)
+ name (full name)
+ password
+* Response:
+errorNum
+message
+payload:
