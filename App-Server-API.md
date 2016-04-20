@@ -8,9 +8,9 @@
 1. user (username / email)
 2. password
 * Response:
-** errorNum
-** message
-** payload:
+* errorNum
+* message
+* payload:
 1. token
 
 ### /users/create
