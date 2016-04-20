@@ -8,10 +8,10 @@
 1. user (username / email)
 2. password
 * Response:
-* errorNum
-* message
-* payload:
-1. token
+1. errorNum
+2. message
+3. payload:
+3.1 token
 
 ### /users/create
 * Request Type: POST
@@ -20,5 +20,6 @@
 1. user (username / email)
 2. name (full name)
 3. password
-*Response (payload):
-1. -
+* Response (payload):
+1. payload
+1.1 -
