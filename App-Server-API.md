@@ -5,8 +5,8 @@
 * **Request Type:** GET
 * **Content-Type:** application/json
 * **_Request_**
-user (username / email)
-password
+* user (username / email)
+* password
 * _**Response:**_
 * errorNum
 * message
