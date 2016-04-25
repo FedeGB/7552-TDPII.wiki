@@ -3,14 +3,16 @@
 ## Request relacionadas con usuarios
 ### /users/login
 * Request Type: GET
-* Content-Type: {application/json}
+* Content-Type: application/json
 * Request
 user (username / email)
 password
-* Response:
+* _**Response:**_
 * errorNum
 * message
-* payload:
+* _metadata:_
+* size
+* _payload:_
 * token
 
 ### /users/create
