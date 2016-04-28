@@ -8,7 +8,6 @@ Hacer login a un usuario para poder utilizar los recursos que exigen autenticaci
 **user** - ID del usuario (mail del usuario)<br>
 **password**
 ### Respuesta
-**Content-Type:** _application/json_<br>
 **errorNum** - código de error (0 indica success)<br>
 **message** - mensaje asociado al código de error<br>
 **_metadata:_** - Información de metadata sobre la respuesta  
