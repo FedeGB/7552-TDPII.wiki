@@ -7,7 +7,6 @@ Obtener los matches dados del usuario.
 ### Parámetros
 **user** - ID del usuario (mail del usuario)<br>
 ### Respuesta
-**Content-Type:** _application/json_<br>
 **errorNum** - código de error (0 indica success)<br>
 **message** - mensaje asociado al código de error<br>
 **_metadata:_** - Información de metadata sobre la respuesta  
