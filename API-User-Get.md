@@ -29,6 +29,7 @@ Ejemplo de payload!
    "alias": "not a user",
    "email": "usuario@usuario.com",
    "photo_profile": "< base_64 >",
+   "sex" : "male",
    "interests": [
       {"category": "music/band", "value": "michael jackson"},
       {"category": "music/band", "value": "pearl jam"},
