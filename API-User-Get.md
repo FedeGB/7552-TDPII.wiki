@@ -1,7 +1,55 @@
+
 ## Descripción
-Obtener información sobre el usuario de la sesión
+Obtener información sobre todos los usuarios de la sesión
 ## URI del recurso
-/users/get
+/users
+### Información del recurso
+**Tipo de request:** GET
+### Parámetros
+-
+### Respuesta
+**errorNum** - código de error (0 indica success)<br>
+**message** - mensaje asociado al código de error<br>
+**_metadata:_** - Información de metadata sobre la respuesta  
+1. **size** - Cantidad de elementos devueltos en el _payload_  
+**_payload:_** - Elementos pertinentes a devolver (si no necesita devolver nada éste esta vacio)  
+1. **id**  
+2. **name**  
+3. **alias**  
+4. **email**  
+5. **photo_profile**
+6. **interests**  
+7. **location**
+
+Ejemplo de la respuesta:
+```json
+
+{
+  "errorNum": 0,
+  "message": "",
+  "metadata": {
+    "size": 1
+  },
+  "payload": {
+    "Users": [
+      {
+        "latitude": 0,
+        "longitude": 0,
+        "matches": [],
+        "name": "juan",
+        "password": "hola",
+        "perfilImage": "",
+        "token": "juanmahola",
+        "username": "juanma"
+      }
+    ]
+  }
+}
+
+## Descripción
+Obtener información sobre todos los usuarios de la sesión
+## URI del recurso
+/users/username
 ### Información del recurso
 **Tipo de request:** GET
 ### Parámetros
