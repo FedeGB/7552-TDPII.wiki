@@ -1,7 +1,8 @@
+-
 ## Descripción
 Enviar aceptación (like) o rechazo (not like) de un usuario "candidato".
-## URI del recurso
-/users/like
+### URI del recurso
+/users
 ### Información del recurso
 **Tipo de request:** POST
 ### Parámetros
