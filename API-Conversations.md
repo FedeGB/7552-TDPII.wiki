@@ -1,7 +1,7 @@
 ## Descripción
 Devuelve la conversación entre dos usuarios
 ## URI del recurso
-/conversations/get
+/conversations
 ### Información del recurso
 **Tipo de request:** GET
 ### Parámetros
