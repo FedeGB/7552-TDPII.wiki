@@ -1,5 +1,5 @@
 
-## Obtener todos los usuarios: /users
+## Descripcion
 Obtener información sobre todos los usuarios de la sesión
 # URI del recurso
 /users
@@ -48,8 +48,8 @@ Ejemplo de la respuesta:
 ```
 ------------------------------------
 
-## Obtener usuario especifico: /users/username
-Obtener información sobre todos los usuarios de la sesión
+## Descripcion
+Obtener usuario especifico: /users/username
 # URI del recurso
 /users/username
 # Información del recurso
@@ -91,8 +91,8 @@ Ejemplo de payload!
 
 ------------------------------------
 
-## Editar usuario especifico /users/username
-Obtener información sobre todos los usuarios de la sesión
+## Descripcion
+Editar usuario especifico /users/username
 # URI del recurso
 /users/username
 # Información del recurso
@@ -115,8 +115,8 @@ Obtener información sobre todos los usuarios de la sesión
 
 ------------------------------------
 
-## Elimitar usuario especifico /users/username
-Obtener información sobre todos los usuarios de la sesión
+## Descripcion
+Elimitar usuario especifico /users/username
 # URI del recurso
 /users/username
 # Información del recurso
