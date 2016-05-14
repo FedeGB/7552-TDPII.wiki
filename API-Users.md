@@ -1,13 +1,13 @@
 
-## Descripción
+## Obtener todos los usuarios: /users
 Obtener información sobre todos los usuarios de la sesión
-## URI del recurso
+# URI del recurso
 /users
-### Información del recurso
+# Información del recurso
 **Tipo de request:** GET
-### Parámetros
--
-### Respuesta
+# Parámetros
+No
+# Respuesta
 **errorNum** - código de error (0 indica success)<br>
 **message** - mensaje asociado al código de error<br>
 **_metadata:_** - Información de metadata sobre la respuesta  
@@ -46,16 +46,17 @@ Ejemplo de la respuesta:
   }
 }
 ```
+------------------------------------
 
-## Descripción
+## Obtener usuario especifico: /users/username
 Obtener información sobre todos los usuarios de la sesión
-## URI del recurso
+# URI del recurso
 /users/username
-### Información del recurso
+# Información del recurso
 **Tipo de request:** GET
-### Parámetros
+# Parámetros
 **username** - ID del usuario (mail del usuario)<br>
-### Respuesta
+# Respuesta
 **errorNum** - código de error (0 indica success)<br>
 **message** - mensaje asociado al código de error<br>
 **_metadata:_** - Información de metadata sobre la respuesta  
@@ -87,3 +88,51 @@ Ejemplo de payload!
    "location": {"latitude": -121.45356, "longitude": 46.51119}
 }
 ```
+
+------------------------------------
+
+## Editar usuario especifico /users/username
+Obtener información sobre todos los usuarios de la sesión
+# URI del recurso
+/users/username
+# Información del recurso
+**Tipo de request:** PUT
+# Parámetros
+**username** - ID del usuario (mail del usuario)<br>
+# Respuesta
+**errorNum** - código de error (0 indica success)<br>
+**message** - mensaje asociado al código de error<br>
+**_metadata:_** - Información de metadata sobre la respuesta  
+1. **size** - Cantidad de elementos devueltos en el _payload_  
+**_payload:_** - Elementos pertinentes a devolver (si no necesita devolver nada éste esta vacio)  
+1. **id**  
+2. **name**  
+3. **alias**  
+4. **email**  
+5. **photo_profile**
+6. **interests**  
+7. **location**
+
+------------------------------------
+
+## Elimitar usuario especifico /users/username
+Obtener información sobre todos los usuarios de la sesión
+# URI del recurso
+/users/username
+# Información del recurso
+**Tipo de request:** DELETE
+# Parámetros
+**username** - ID del usuario (mail del usuario)<br>
+# Respuesta
+**errorNum** - código de error (0 indica success)<br>
+**message** - mensaje asociado al código de error<br>
+**_metadata:_** - Información de metadata sobre la respuesta  
+1. **size** - Cantidad de elementos devueltos en el _payload_  
+**_payload:_** - Elementos pertinentes a devolver (si no necesita devolver nada éste esta vacio)  
+1. **id**  
+2. **name**  
+3. **alias**  
+4. **email**  
+5. **photo_profile**
+6. **interests**  
+7. **location**
