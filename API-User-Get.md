@@ -45,7 +45,7 @@ Ejemplo de la respuesta:
     ]
   }
 }
-```json
+```
 
 ## Descripción
 Obtener información sobre todos los usuarios de la sesión
