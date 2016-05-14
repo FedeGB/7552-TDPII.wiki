@@ -1,13 +1,13 @@
 
 ## Descripcion
 Obtener información sobre todos los usuarios de la sesión
-# URI del recurso
+### URI del recurso
 /users
-# Información del recurso
+### Información del recurso
 **Tipo de request:** GET
-# Parámetros
+### Parámetros
 No
-# Respuesta
+### Respuesta
 **errorNum** - código de error (0 indica success)<br>
 **message** - mensaje asociado al código de error<br>
 **_metadata:_** - Información de metadata sobre la respuesta  
@@ -50,11 +50,11 @@ Ejemplo de la respuesta:
 
 ## Descripcion
 Obtener usuario especifico: /users/username
-# URI del recurso
+### URI del recurso
 /users/username
-# Información del recurso
+### Información del recurso
 **Tipo de request:** GET
-# Parámetros
+### Parámetros
 **username** - ID del usuario (mail del usuario)<br>
 # Respuesta
 **errorNum** - código de error (0 indica success)<br>
@@ -93,13 +93,13 @@ Ejemplo de payload!
 
 ## Descripcion
 Editar usuario especifico /users/username
-# URI del recurso
+### URI del recurso
 /users/username
-# Información del recurso
+### Información del recurso
 **Tipo de request:** PUT
-# Parámetros
+### Parámetros
 **username** - ID del usuario (mail del usuario)<br>
-# Respuesta
+### Respuesta
 **errorNum** - código de error (0 indica success)<br>
 **message** - mensaje asociado al código de error<br>
 **_metadata:_** - Información de metadata sobre la respuesta  
