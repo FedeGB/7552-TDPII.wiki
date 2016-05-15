@@ -49,6 +49,41 @@ Ejemplo de la respuesta:
 ------------------------------------
 
 ## Descripcion
+Dar de alta a un usuario nuevo 
+### URI del recurso
+/users
+### Información del recurso
+**Tipo de request:** POST
+### Parámetros
+username, name, password
+Ejemplo: {"username":"juanma", "name": "juan", "password":"hola"}
+### Respuesta
+**errorNum** - código de error (0 indica success)<br>
+**message** - mensaje asociado al código de error<br>
+**_metadata:_** - Información de metadata sobre la respuesta  
+1. **size** - Cantidad de elementos devueltos en el _payload_  
+**_payload:_** - Elementos pertinentes a devolver (si no necesita devolver nada éste esta vacio)  
+1. **id**  
+2. **name**  
+3. **alias**  
+4. **email**  
+5. **photo_profile**
+6. **interests**  
+7. **location**
+
+Ejemplo de la respuesta:
+```json
+{
+  "errorNum": 0,
+  "message": "Registered",
+  "metadata": {
+    "size": 0
+  },
+  "payload": 0
+}```
+------------------------------------
+
+## Descripcion
 Obtener usuario especifico: /users/username
 ### URI del recurso
 /users/username
