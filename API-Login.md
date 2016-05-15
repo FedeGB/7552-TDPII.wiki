@@ -1,7 +1,7 @@
 ## Descripción
 Hacer login a un usuario para poder utilizar los recursos que exigen autenticación de la API.
 ## URI del recurso
-/users/login
+/login
 ### Información del recurso
 **Tipo de request:** GET
 ### Parámetros
