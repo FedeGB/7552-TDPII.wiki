@@ -14,3 +14,8 @@ Obtener los matches dados del usuario.
 **_payload:_** - Elementos pertinentes a devolver (si no necesita devolver nada éste esta vacio)  
 1. **matches** - Json Array con Matches dados (usernames)  
 (Completar los que falten)
+
+Ejemplo de payload!
+```json
+"payload" : { "matches" : ["juan", "demian", "fede", "bruno"] }
+```
