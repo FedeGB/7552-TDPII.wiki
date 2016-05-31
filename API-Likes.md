@@ -16,4 +16,22 @@ Enviar aceptación (like) o rechazo (not like) de un usuario "candidato".
 **_metadata:_** - Información de metadata sobre la respuesta  
 1. **size** - Cantidad de elementos devueltos en el _payload_  
 **_payload:_** - Elementos pertinentes a devolver (si no necesita devolver nada éste esta vacio)  
-
+Ejemplo body request:
+```json
+{
+    "user1":"4",
+    "user2":"5",
+    "like":true
+}
+```
+Ejemplo response:
+```json  
+{
+  "errorNum": 0,
+  "message": "Like Saved",
+  "metadata": {
+    "size": 0
+  },
+  "payload": 0
+}
+```
