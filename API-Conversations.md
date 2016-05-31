@@ -20,3 +20,32 @@ Estos mensajes contienen:
 * id
 * data
 * date
+
+Ejemplo respuesta:
+```json
+{
+  "errorNum": 0,
+  "message": "",
+  "metadata": {
+    "size": 1
+  },
+  "payload": {
+    "messages": [
+      {
+        "data": "",
+        "date": "00:32:44 - 2016/05/31.",
+        "id": "0",
+        "receptor": "5",
+        "sender": "4"
+      },
+      {
+        "data": "hola",
+        "date": "00:39:19 - 2016/05/31.",
+        "id": "1",
+        "receptor": "5",
+        "sender": "4"
+      }
+    ]
+  }
+}
+```  
