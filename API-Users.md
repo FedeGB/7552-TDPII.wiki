@@ -81,7 +81,8 @@ Ejemplo de la respuesta:
     "size": 0
   },
   "payload": 0
-}```
+}
+```
 ------------------------------------
 
 ## Descripcion
