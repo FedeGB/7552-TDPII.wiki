@@ -56,7 +56,8 @@ Dar de alta a un usuario nuevo
 **Tipo de request:** POST
 ### Parámetros
 username, name, password
-Ejemplo: {"username":"juanma", "name": "juan", "password":"hola"}
+Ejemplo: {"username":"juanma", "name": "juan", "password":"hola", "sex":"M"}  
+Sex puede ser "M" o "W"  
 ### Respuesta
 **errorNum** - código de error (0 indica success)<br>
 **message** - mensaje asociado al código de error<br>
@@ -146,8 +147,33 @@ Editar usuario especifico /users/username
 4. **email**  
 5. **photo_profile**
 6. **interests**  
-7. **location**
-
+7. **location**  
+Ejemplo de PUT parametros de body de PUT request:  
+```json
+{
+"username": "username",
+"name": "usuario",
+“alias”: “not a user”,
+“email”: “usuario@usuario.com”,
+“sex”: “M”,
+“age”: 30,
+"photo_profile": "< base_64 >",
+"interests": [{
+	"category": "music / band",
+	"value": "radiohead"
+	}, {
+	"category": "music / band",
+	"value": "pearl jam"
+	}, {
+	"category": "outdoors",
+	"value": "running"
+	}],
+“location”: { 
+        “latitude”: -121.45356,
+        “longitude”: 46.51119
+        }
+}
+```
 ------------------------------------
 
 ## Descripcion
@@ -170,4 +196,10 @@ Elimitar usuario especifico /users/username
 4. **email**  
 5. **photo_profile**
 6. **interests**  
-7. **location**
+7. **location**  
+Ejemplo de body de Delete request
+```json
+{
+    "username":"ff5"
+}
+```
