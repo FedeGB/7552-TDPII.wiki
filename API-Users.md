@@ -135,7 +135,7 @@ Editar usuario especifico /users/username
 ### Información del recurso
 **Tipo de request:** PUT
 ### Parámetros
-**username** - ID del usuario (mail del usuario)<br>
+**username** - ID del usuario (mail del usuario) **Requierido**<br>
 ### Respuesta
 **errorNum** - código de error (0 indica success)<br>
 **message** - mensaje asociado al código de error<br>
@@ -169,7 +169,7 @@ Ejemplo de PUT parametros de body de PUT request:
 	"category": "outdoors",
 	"value": "running"
 	}],
-location": { 
+"location": { 
         "latitude": -121.45356,
         "longitude": 46.51119
         }
