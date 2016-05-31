@@ -153,10 +153,10 @@ Ejemplo de PUT parametros de body de PUT request:
 {
 "username": "username",
 "name": "usuario",
-“alias”: “not a user”,
-“email”: “usuario@usuario.com”,
-“sex”: “M”,
-“age”: 30,
+"alias": "not a user",
+"email": "usuario@usuario.com",
+"sex": "M",
+"age": 30,
 "photo_profile": "< base_64 >",
 "interests": [{
 	"category": "music / band",
@@ -168,9 +168,9 @@ Ejemplo de PUT parametros de body de PUT request:
 	"category": "outdoors",
 	"value": "running"
 	}],
-“location”: { 
-        “latitude”: -121.45356,
-        “longitude”: 46.51119
+location": { 
+        "latitude": -121.45356,
+        "longitude": 46.51119
         }
 }
 ```
