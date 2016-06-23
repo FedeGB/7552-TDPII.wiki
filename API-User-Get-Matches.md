@@ -1,7 +1,7 @@
 ## Descripción
 Obtener los matches dados del usuario.
 ## URI del recurso
-/users/getMatches
+/users/username/matches
 ### Información del recurso
 **Tipo de request:** GET
 ### Parámetros
